@@ -1,0 +1,10 @@
+# Matikan daftar isi folder
+Options -Indexes
+
+# Halaman awal
+DirectoryIndex index.php
+
+# Lindungi file sensitif
+<FilesMatch "\.(sql|log|ini|htaccess)$">
+  Require all denied
+</FilesMatch>
